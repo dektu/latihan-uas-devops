@@ -31,6 +31,7 @@
     </header>
 
     <main class="grid">
+        @include('features.square-root')
         {{-- SLOT FITUR --}}
     </main>
 </body>
