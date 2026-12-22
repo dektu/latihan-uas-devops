@@ -32,6 +32,7 @@
 
     <main class="grid">
         @include('features.square-root')
+        @include('features.circle-area')
         {{-- SLOT FITUR --}}
     </main>
 </body>
